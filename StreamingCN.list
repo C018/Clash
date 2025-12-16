@@ -1,65 +1,65 @@
 # (Video)
 # > Acfun
-DOMAIN-SUFFIX,acfun.cn
-DOMAIN-SUFFIX,aixifan.com
+host-suffix,acfun.cn
+host-suffix,aixifan.com
 # > bilibili
-DOMAIN-SUFFIX,biliapi.net
-DOMAIN-SUFFIX,bilibili.com
-DOMAIN-SUFFIX,bilivideo.com
-DOMAIN-SUFFIX,hdslb.com
+host-suffix,biliapi.net
+host-suffix,bilibili.com
+host-suffix,bilivideo.com
+host-suffix,hdslb.com
 # > Tencent Video
-DOMAIN-SUFFIX,video.qq.com
-DOMAIN-SUFFIX,i.qq.com
-DOMAIN-SUFFIX,v.qq.com
+host-suffix,video.qq.com
+host-suffix,i.qq.com
+host-suffix,v.qq.com
 # > iQiyi
-DOMAIN-SUFFIX,iqiyi.com
-DOMAIN-SUFFIX,71edge.com
+host-suffix,iqiyi.com
+host-suffix,71edge.com
 # > Youku
-DOMAIN-SUFFIX,soku.com
-DOMAIN-SUFFIX,youku.com
-DOMAIN-SUFFIX,ykimg.com
+host-suffix,soku.com
+host-suffix,youku.com
+host-suffix,ykimg.com
 # > XiGua
-DOMAIN-SUFFIX,ixigua.com
-DOMAIN-SUFFIX,snssdk.com
+host-suffix,ixigua.com
+host-suffix,snssdk.com
 # > HunanTV
-DOMAIN-SUFFIX,hitv.com
-DOMAIN-SUFFIX,hunantv.com
-DOMAIN-SUFFIX,mgtv.com
+host-suffix,hitv.com
+host-suffix,hunantv.com
+host-suffix,mgtv.com
 # > Le
-DOMAIN-SUFFIX,le.com
+host-suffix,le.com
 # > PPLive
-DOMAIN-SUFFIX,pplive.cn
-DOMAIN-SUFFIX,pptv.com
+host-suffix,pplive.cn
+host-suffix,pptv.com
 # > Sohu Video
-DOMAIN-SUFFIX,itc.cn
-DOMAIN-SUFFIX,sohu.com
+host-suffix,itc.cn
+host-suffix,sohu.com
 # > Migu Video
-DOMAIN-SUFFIX,cmvideo.cn
-DOMAIN-SUFFIX,miguvideo.com
+host-suffix,cmvideo.cn
+host-suffix,miguvideo.com
 
 # (Music)
 # > QQ Music
-DOMAIN-SUFFIX,music.qq.com
-DOMAIN-SUFFIX,music.tc.qq.com
-DOMAIN-SUFFIX,qqmusic.qq.com
-DOMAIN-SUFFIX,tencentmusic.com
-DOMAIN-SUFFIX,y.qq.com
-DOMAIN,aqqmusic.tc.qq.com
-DOMAIN,moo.qq.com
+host-suffix,music.qq.com
+host-suffix,music.tc.qq.com
+host-suffix,qqmusic.qq.com
+host-suffix,tencentmusic.com
+host-suffix,y.qq.com
+host,aqqmusic.tc.qq.com
+host,moo.qq.com
 # > China Music Corp
-DOMAIN-SUFFIX,kuwo.cn
-DOMAIN-SUFFIX,kugou.com
+host-suffix,kuwo.cn
+host-suffix,kugou.com
 # > Netease Cloud Music
-DOMAIN-SUFFIX,music.163.com
-DOMAIN-SUFFIX,music.126.net
-DOMAIN,mam.netease.com
-DOMAIN,api.iplay.163.com
+host-suffix,music.163.com
+host-suffix,music.126.net
+host,mam.netease.com
+host,api.iplay.163.com
 # > Qianqian Music
-DOMAIN-SUFFIX,qianqian.com
-DOMAIN-SUFFIX,taihe.com
+host-suffix,qianqian.com
+host-suffix,taihe.com
 # > Migu Music
-DOMAIN-SUFFIX,migu.cn
+host-suffix,migu.cn
 # > Xiaomi
-DOMAIN-SUFFIX,ai.xiaomi.com
-DOMAIN-SUFFIX,music.xiaomi.com
-DOMAIN-SUFFIX,dmhmusic.com
+host-suffix,ai.xiaomi.com
+host-suffix,music.xiaomi.com
+host-suffix,dmhmusic.com
